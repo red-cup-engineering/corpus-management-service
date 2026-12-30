@@ -1,10 +1,11 @@
 ---
 name: managing-project-corpus-knowledge
-description: Admits one ActivityStreams Offer, derive separated knowledge-form MAPE stages, and return explicit advice without customer writes or contradiction erasure. Use when asked to admit one ActivityStreams Offer, derive separated knowledge-form MAPE stages, and return explicit advice without customer writes or contradiction erasure.
+description: "Check one ActivityStreams offer and separate the different kinds of knowledge you derive from it."
 ---
-# managing-project-corpus-knowledge
 
-Admit one ActivityStreams Offer, derive separated knowledge-form MAPE stages, and return explicit advice without customer writes or contradiction erasure.
+# Check one ActivityStreams offer and separate the different kinds of knowledge you derive from it
+
+Accept one ActivityStreams Offer. Record what you know at each MAPE stage separately. Return advice, keep conflicting evidence visible, and leave the customer’s data unchanged.
 
 Authored executable: `scripts/manage-project-corpus-knowledge.js`.
 
